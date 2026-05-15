@@ -1,0 +1,221 @@
+*{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+    
+}
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+.navLogo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+
+}
+.Border{
+    border: 2px solid transparent;
+}
+.Border:hover{
+    border: 2px solid white;
+}
+.deliver{
+    color: #cccccc;
+    font-size: 13px;
+    margin-left: 17px;
+    
+}
+.India{
+    
+    margin: 2px;
+}
+.addressIcon{
+    display: flex;
+    align-items: center;
+
+}
+.navSearch{
+    display: flex;
+    align-items: center;
+    width: 1020px;
+    height: 40px;
+    background-color: white;
+    border-radius: 4px;
+    margin: 15px;
+    
+}
+#all{
+    height: 40px;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    background-color: #f3f3f3;
+    border: none;
+
+}
+.placeholder{
+    height: 34px;
+    width: 1000px;
+    
+    border: none;
+}
+.searchIcon{
+    background-color: orange;
+    width: 45px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    
+}
+.searchIcon:hover{
+    height: 42px;
+    width: 47px;
+}
+
+span{
+    display: flex;
+    font-size: 10px;
+    
+}
+.account{
+    font-size: 13px;
+    font-weight:700;
+    display: flex;
+    align-items: center;
+
+}
+
+.navSearch:hover{
+    border: 2px solid orange;
+}
+.cart i{
+    font-size: 35px;
+}
+.cart{
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px;
+}
+.panel{
+    height: 39px;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    background-color: rgb(39, 38, 39);
+    align-items: center;
+}
+.panelC{
+    font-size: 15px;
+}
+.panelAll{
+    font-weight: 900;
+}
+.navSignin{
+    padding-top: 15px;
+}
+.return{
+    padding-top: 15px;
+}
+.heroImage{
+    background-image: url(HERO.jpg);
+    height: 380px;
+    margin-right: 200px;
+    margin-left: 200px;
+
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    
+    
+}
+.heroMsg{
+    height: 40px;
+    background-color: white;
+    width: 96%;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    
+    
+}
+.heroMsg a{
+    
+    color: #007185;
+    
+
+}
+.shop{
+    display: flex;
+    justify-content: space-evenly;
+}
+.box1{
+    height: 400px;
+    width: 24.5%;
+    margin-left: 200px;
+    margin-right: 5px;
+    font-size: 18.73px;
+
+}
+.box2{
+    height: 400px;
+    width: 24.5%;
+    
+    margin-right: 5px;
+}
+.box3{
+    height: 400px;
+    width: 24.5%;
+    font-size: 18.73px;
+    margin-right: 5px;
+    
+}
+.box4{
+    height: 400px;
+    width: 24.5%;
+    margin-right: 200px;
+    
+}
+.box4Image{
+    height: 330px;
+    background-size: cover;
+    background-image: url(https://images-na.ssl-images-amazon.com/images/G/01/softlines/shopbop/ingress/2025/january/mp_20241203_newyearnewyou_category_desktop_379x304._SY304_CB537168421_.jpg)
+    
+
+
+
+}
+.box1Image{
+    height: 330px;
+    background-size: cover;
+    background-image: url(box1_image.jpg);
+}
+.box2Image{
+    height: 330px;
+    background-size: cover;
+    background-image: url(box2_image.jpg);
+}
+.box3Image{
+    height: 330px;
+    background-size: cover;
+    background-image: url(box3_image.jpg);
+}
+.boxContent{
+    padding: 10px;
+}
+
+
